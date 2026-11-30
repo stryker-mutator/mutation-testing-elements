@@ -71,6 +71,8 @@ lazy val docs = project
     scalaVersion := Scala3,
     mdocOut      := file("."),
     mdocExtraArguments += "--no-link-hygiene",
+    // mdoc_3 depends on scalameta_2.13, which brings in sourcecode_2.13 next to sourcecode_3
+    excludeDependencies += ExclusionRule("com.lihaoyi", "sourcecode_2.13"),
     Compile / run / baseDirectory := (LocalRootProject / baseDirectory).value
   )
   .dependsOn(circe.jvm(Scala3))
@@ -126,7 +128,7 @@ version                  := packageVersion(file("."))
 organization             := "io.stryker-mutator"
 versionScheme            := Some("semver-spec")
 homepage                 := Some(uri("https://stryker-mutator.io/"))
-licenses += "Apache-2.0" -> url(
+licenses += "Apache-2.0" -> uri(
   "https://www.apache.org/licenses/LICENSE-2.0"
 )
 scmInfo := Some(
