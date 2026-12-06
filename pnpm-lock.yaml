@@ -291,8 +291,8 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(playwright@1.65.2)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.0))(vitest@5.1.2)
       anser:
-        specifier: 2.3.5
-        version: 2.3.5
+        specifier: 2.3.6
+        version: 2.3.6
       cross-env:
         specifier: 10.1.0
         version: 10.1.0
@@ -1885,8 +1885,8 @@ packages:
     resolution: {integrity: sha512-3vERzJ65UFDr3C7uozLJwsNcQS3FS784dSh583oDgDTTZMgXe3/pdyXgKndxiP5R2lvYRfW6gSl145Hnyf2OFA==}
     engines: {node: '>= 14'}
 
-  anser@2.3.5:
-    resolution: {integrity: sha512-vcZjxvvVoxTeR5XBNJB38oTu/7eDCZlwdz32N1eNgpyPF7j/Z7Idf+CUwQOkKKpJ7RJyjxgLHCM7vdIK0iCNMQ==}
+  anser@2.3.6:
+    resolution: {integrity: sha512-isxDXhKcBDAQYCnFmpwAPr9SIRQkNOgBmJII8zBF/RxHwuYp4UE+9MY9rdboBCbZUCI6wKSThSQRmgvRNYU2tw==}
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -5479,7 +5479,7 @@ snapshots:
 
   angular-html-parser@10.11.0: {}
 
-  anser@2.3.5: {}
+  anser@2.3.6: {}
 
   ansi-regex@5.0.1: {}
 
