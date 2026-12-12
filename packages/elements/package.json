@@ -55,7 +55,7 @@
     "@tailwindcss/vite": "4.3.5",
     "@types/prismjs": "1.26.6",
     "@vitest/browser-playwright": "5.1.2",
-    "anser": "2.3.6",
+    "anser": "2.4.0",
     "cross-env": "10.1.0",
     "eslint": "catalog:",
     "eslint-config-mte": "workspace:*",
