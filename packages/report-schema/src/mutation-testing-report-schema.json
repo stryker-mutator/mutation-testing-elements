@@ -2,32 +2,32 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "http://stryker-mutator.io/report.schema.json",
   "title": "MutationTestResult",
-  "description": "Schema for a mutation testing report.",
+  "description": "Schema for a mutation testing report",
   "type": "object",
   "required": ["schemaVersion", "thresholds", "files"],
   "properties": {
     "config": {
-      "description": "Free-format object that represents the configuration used to run mutation testing.",
+      "description": "Free-format object that represents the configuration used to run mutation testing",
       "type": "object"
     },
     "schemaVersion": {
+      "description": "Major version of this report. Used for compatibility",
+      "examples": ["1", "2.0", "2.0.0"],
       "type": "string",
-      "pattern": "^([1-2])(\\.(([1-9]\\d*)|0)){0,2}$",
-      "description": "Major version of this report. Used for compatibility.",
-      "examples": ["1", "2.0", "2.0.0"]
+      "pattern": "^([1-2])(\\.(([1-9]\\d*)|0)){0,2}$"
     },
     "files": {
-      "type": "object",
       "title": "FileResultDictionary",
-      "description": "All mutated files.",
+      "description": "All mutated files",
+      "type": "object",
       "additionalProperties": {
-        "type": "object",
         "title": "FileResult",
-        "description": "Mutated file, with the relative path of the file as the key.",
+        "description": "Mutated file, with the relative path of the file as the key",
+        "type": "object",
         "required": ["language", "source", "mutants"],
         "properties": {
           "language": {
-            "description": "Programming language that is used. Used for code highlighting, see https://prismjs.com/#examples.",
+            "description": "Programming language that is used. Used for code highlighting, see https://prismjs.com/#examples",
             "examples": ["javascript", "typescript", "cs", "scala", "java"],
             "type": "string"
           },
@@ -35,35 +35,35 @@
             "type": "array",
             "uniqueItems": true,
             "items": {
-              "type": "object",
               "title": "MutantResult",
-              "description": "Single mutation.",
+              "description": "Single mutation",
+              "type": "object",
               "required": ["id", "mutatorName", "location", "status"],
               "properties": {
                 "coveredBy": {
+                  "description": "The test ids that covered this mutant. If a mutation testing framework doesn't measure this information, it can simply be left out",
                   "type": "array",
-                  "description": "The test ids that covered this mutant. If a mutation testing framework doesn't measure this information, it can simply be left out.",
                   "items": {
                     "type": "string"
                   }
                 },
                 "description": {
-                  "type": "string",
-                  "description": "Description of the applied mutation.",
-                  "examples": ["removed call to java/io/Writer::write"]
+                  "description": "Description of the applied mutation",
+                  "examples": ["removed call to java/io/Writer::write"],
+                  "type": "string"
                 },
                 "duration": {
-                  "type": "number",
-                  "description": "The net time it took to test this mutant in milliseconds. This is the time measurement without overhead from the mutation testing framework."
+                  "description": "The net time it took to test this mutant in milliseconds. This is the time measurement without overhead from the mutation testing framework",
+                  "type": "number"
                 },
                 "id": {
-                  "type": "string",
-                  "description": "Unique id, can be used to correlate this mutant across reports.",
-                  "examples": ["321321"]
+                  "description": "Unique id, can be used to correlate this mutant across reports",
+                  "examples": ["321321"],
+                  "type": "string"
                 },
                 "killedBy": {
+                  "description": "The test ids that killed this mutant. It is a best practice to \"bail\" on first failing test, in which case you can fill this array with that one test",
                   "type": "array",
-                  "description": "The test ids that killed this mutant. It is a best practice to \"bail\" on first failing test, in which case you can fill this array with that one test.",
                   "items": {
                     "type": "string"
                   }
@@ -72,38 +72,37 @@
                   "$ref": "#/definitions/location"
                 },
                 "mutatorName": {
-                  "type": "string",
-                  "description": "Category of the mutation.",
-                  "examples": ["ConditionalExpression", "EqualityOperator", "LogicalOperator"]
+                  "description": "Category of the mutation",
+                  "examples": ["ConditionalExpression", "EqualityOperator", "LogicalOperator"],
+                  "type": "string"
                 },
                 "replacement": {
-                  "type": "string",
-                  "description": "Actual mutation that has been applied.",
-                  "examples": ["-", "+", "&&", "||"]
+                  "description": "Actual mutation that has been applied",
+                  "examples": ["-", "+", "&&", "||"],
+                  "type": "string"
                 },
                 "static": {
-                  "type": "boolean",
-                  "description": "A static mutant means that it was loaded once at during initialization, this makes it slow or even impossible to test, depending on the mutation testing framework."
+                  "description": "A static mutant means that it was loaded once at during initialization, this makes it slow or even impossible to test, depending on the mutation testing framework",
+                  "type": "boolean"
                 },
                 "status": {
-                  "type": "string",
                   "title": "MutantStatus",
-                  "description": "Result of the mutation.",
+                  "description": "Result of the mutation",
                   "enum": ["Killed", "Survived", "NoCoverage", "CompileError", "RuntimeError", "Timeout", "Ignored", "Pending"]
                 },
                 "statusReason": {
-                  "type": "string",
-                  "description": "The reason that this mutant has this status. In the case of a killed mutant, this should be filled with the failure message(s) of the failing tests. In case of an error mutant, this should be filled with the error message."
+                  "description": "The reason that this mutant has this status. In the case of a killed mutant, this should be filled with the failure message(s) of the failing tests. In case of an error mutant, this should be filled with the error message",
+                  "type": "string"
                 },
                 "testsCompleted": {
-                  "type": "number",
-                  "description": "The number of tests actually completed in order to test this mutant. Can differ from \"coveredBy\" because of bailing a mutant test run after first failing test."
+                  "description": "The number of tests actually completed in order to test this mutant. Can differ from \"coveredBy\" because of bailing a mutant test run after first failing test",
+                  "type": "number"
                 }
               }
             }
           },
           "source": {
-            "description": "Full source code of the original file (without mutants), this is used to display exactly what was changed for each mutant.",
+            "description": "Full source code of the original file (without mutants), this is used to display exactly what was changed for each mutant",
             "examples": ["using System; using....."],
             "type": "string"
           }
@@ -111,34 +110,34 @@
       }
     },
     "testFiles": {
-      "type": "object",
       "title": "TestFileDefinitionDictionary",
-      "description": "Test file definitions by file path OR class name.",
+      "description": "Test file definitions by file path OR class name",
+      "type": "object",
       "additionalProperties": {
-        "type": "object",
         "title": "TestFile",
         "description": "A file containing one or more tests",
+        "type": "object",
         "required": ["tests"],
         "properties": {
           "source": {
-            "description": "Full source code of the test file, this can be used to display in the report.",
+            "description": "Full source code of the test file, this can be used to display in the report",
             "type": "string"
           },
           "tests": {
             "type": "array",
             "items": {
-              "type": "object",
               "title": "TestDefinition",
+              "description": "A test in your test file",
+              "type": "object",
               "required": ["id", "name"],
-              "description": "A test in your test file.",
               "properties": {
                 "id": {
-                  "type": "string",
-                  "description": "Unique id of the test, used to correlate what test killed a mutant."
+                  "description": "Unique id of the test, used to correlate what test killed a mutant",
+                  "type": "string"
                 },
                 "name": {
-                  "type": "string",
-                  "description": "Name of the test, used to display the test."
+                  "description": "Name of the test, used to display the test",
+                  "type": "string"
                 },
                 "location": {
                   "$ref": "#/definitions/openEndLocation"
@@ -150,88 +149,88 @@
       }
     },
     "thresholds": {
-      "type": "object",
       "title": "Thresholds",
-      "description": "Thresholds for the status of the reported application.",
+      "description": "Thresholds for the status of the reported application",
+      "type": "object",
       "required": ["high", "low"],
       "properties": {
         "high": {
+          "description": "Higher bound threshold",
+          "examples": [80],
           "type": "integer",
-          "description": "Higher bound threshold.",
-          "minimum": 0,
           "maximum": 100,
-          "examples": [80]
+          "minimum": 0
         },
         "low": {
+          "description": "Lower bound threshold",
+          "examples": [60],
           "type": "integer",
-          "description": "Lower bound threshold.",
-          "minimum": 0,
           "maximum": 100,
-          "examples": [60]
+          "minimum": 0
         }
       }
     },
     "projectRoot": {
-      "type": "string",
-      "description": "The optional location of the project root.",
-      "examples": ["C:\\Projects\\project-under-test", "/home/user/projects/project-under-test"]
+      "description": "The optional location of the project root",
+      "examples": ["C:\\Projects\\project-under-test", "/home/user/projects/project-under-test"],
+      "type": "string"
     },
     "performance": {
-      "type": "object",
       "title": "PerformanceStatistics",
-      "description": "The performance statistics per phase. Total time should be roughly equal to the sum of all these.",
+      "description": "The performance statistics per phase. Total time should be roughly equal to the sum of all these",
+      "type": "object",
       "required": ["setup", "initialRun", "mutation"],
       "properties": {
         "setup": {
-          "type": "number",
-          "description": "Time it took to run the setup phase in milliseconds."
+          "description": "Time it took to run the setup phase in milliseconds",
+          "type": "number"
         },
         "initialRun": {
-          "type": "number",
-          "description": "Time it took to run the initial test phase (dry-run) in milliseconds."
+          "description": "Time it took to run the initial test phase (dry-run) in milliseconds",
+          "type": "number"
         },
         "mutation": {
-          "type": "number",
-          "description": "Time it took to run the mutation test phase in milliseconds."
+          "description": "Time it took to run the mutation test phase in milliseconds",
+          "type": "number"
         }
       }
     },
     "framework": {
-      "type": "object",
       "title": "FrameworkInformation",
       "description": "Extra information about the framework used",
+      "type": "object",
       "required": ["name"],
       "properties": {
         "name": {
-          "type": "string",
-          "description": "Name of the framework used.",
-          "examples": ["Stryker", "Stryker4s", "Stryker.NET", "Infection PHP", "Pitest"]
+          "description": "Name of the framework used",
+          "examples": ["Stryker", "Stryker4s", "Stryker.NET", "Infection PHP", "Pitest"],
+          "type": "string"
         },
         "version": {
-          "type": "string",
-          "description": "Version of the framework."
+          "description": "Version of the framework",
+          "type": "string"
         },
         "branding": {
-          "type": "object",
           "title": "BrandingInformation",
-          "description": "Extra branding information about the framework used.",
+          "description": "Extra branding information about the framework used",
+          "type": "object",
           "required": ["homepageUrl"],
           "properties": {
             "homepageUrl": {
+              "description": "URL to the homepage of the framework",
               "type": "string",
-              "format": "uri",
-              "description": "URL to the homepage of the framework."
+              "format": "uri"
             },
             "imageUrl": {
-              "type": "string",
-              "description": "URL to an image for the framework, can be a data URL."
+              "description": "URL to an image for the framework, can be a data URL",
+              "type": "string"
             }
           }
         },
         "dependencies": {
-          "type": "object",
           "title": "Dependencies",
-          "description": "Dependencies used by the framework. Key-value pair of dependencies and their versions.",
+          "description": "Dependencies used by the framework. Key-value pair of dependencies and their versions",
+          "type": "object",
           "additionalProperties": {
             "type": "string"
           }
@@ -239,52 +238,52 @@
       }
     },
     "system": {
-      "type": "object",
       "title": "SystemInformation",
-      "description": "Information about the system that performed mutation testing.",
+      "description": "Information about the system that performed mutation testing",
+      "type": "object",
       "required": ["ci"],
       "properties": {
         "ci": {
-          "description": "Did mutation testing run in a Continuous Integration environment (pipeline)? Note that there is no way of knowing this for sure. It's done on a best-effort basis.",
+          "description": "Did mutation testing run in a Continuous Integration environment (pipeline)? Note that there is no way of knowing this for sure. It's done on a best-effort basis",
           "type": "boolean"
         },
         "os": {
-          "type": "object",
           "title": "OSInformation",
+          "type": "object",
           "required": ["platform"],
           "properties": {
             "description": {
-              "type": "string",
               "description": "Human-readable description of the OS",
-              "examples": ["Windows 10 Pro", "Debian Buster", "Ubuntu 20.04.1 LTS"]
+              "examples": ["Windows 10 Pro", "Debian Buster", "Ubuntu 20.04.1 LTS"],
+              "type": "string"
             },
             "platform": {
-              "type": "string",
               "description": "Platform identifier",
-              "examples": ["linux", "win32"]
+              "examples": ["linux", "win32"],
+              "type": "string"
             },
             "version": {
-              "type": "string",
               "description": "Version of the OS or distribution",
-              "examples": ["10.0.19041"]
+              "examples": ["10.0.19041"],
+              "type": "string"
             }
           }
         },
         "cpu": {
-          "type": "object",
           "title": "CpuInformation",
+          "type": "object",
           "required": ["logicalCores"],
           "properties": {
             "baseClock": {
-              "type": "number",
-              "description": "Clock speed in MHz"
+              "description": "Clock speed in MHz",
+              "type": "number"
             },
             "logicalCores": {
               "type": "number"
             },
             "model": {
-              "type": "string",
-              "examples": ["Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz"]
+              "examples": ["Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz"],
+              "type": "string"
             }
           }
         },
@@ -294,8 +293,8 @@
           "required": ["total"],
           "properties": {
             "total": {
-              "type": "number",
-              "description": "The total RAM of the system that performed mutation testing in MB."
+              "description": "The total RAM of the system that performed mutation testing in MB",
+              "type": "number"
             }
           }
         }
@@ -304,27 +303,27 @@
   },
   "definitions": {
     "position": {
-      "type": "object",
       "title": "Position",
-      "description": "Position of a mutation. Both line and column start at one.",
+      "description": "Position of a mutation. Both line and column start at one",
+      "type": "object",
       "required": ["line", "column"],
       "properties": {
         "line": {
+          "examples": [4],
           "type": "integer",
-          "minimum": 1,
-          "examples": [4]
+          "minimum": 1
         },
         "column": {
+          "examples": [3],
           "type": "integer",
-          "minimum": 1,
-          "examples": [3]
+          "minimum": 1
         }
       }
     },
     "location": {
-      "type": "object",
       "title": "Location",
-      "description": "A location with start and end. Start is inclusive, end is exclusive.",
+      "description": "A location with start and end. Start is inclusive, end is exclusive",
+      "type": "object",
       "required": ["start", "end"],
       "properties": {
         "start": {
@@ -336,9 +335,9 @@
       }
     },
     "openEndLocation": {
-      "type": "object",
       "title": "OpenEndLocation",
-      "description": "A location where \"end\" is not required. Start is inclusive, end is exclusive.",
+      "description": "A location where \"end\" is not required. Start is inclusive, end is exclusive",
+      "type": "object",
       "required": ["start"],
       "properties": {
         "start": {
@@ -349,5 +348,51 @@
         }
       }
     }
-  }
+  },
+  "examples": [
+    {
+      "$schema": "https://git.io/mutation-testing-schema",
+      "schemaVersion": "2",
+      "thresholds": {
+        "high": 80,
+        "low": 60
+      },
+      "files": {
+        "src/add.js": {
+          "language": "javascript",
+          "source": "function add(a, b) {\n  return a + b;\n}",
+          "mutants": [
+            {
+              "id": "1",
+              "mutatorName": "ArithmeticOperator",
+              "replacement": "-",
+              "location": {
+                "start": {
+                  "line": 2,
+                  "column": 12
+                },
+                "end": {
+                  "line": 2,
+                  "column": 13
+                }
+              },
+              "status": "Killed",
+              "coveredBy": ["test-1"],
+              "killedBy": ["test-1"]
+            }
+          ]
+        }
+      },
+      "testFiles": {
+        "test/add.spec.js": {
+          "tests": [
+            {
+              "id": "test-1",
+              "name": "add should return the sum of two numbers"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
