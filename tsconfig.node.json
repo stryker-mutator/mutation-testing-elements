@@ -13,5 +13,10 @@
     "packages/*/*.conf.js",
     "stryker.parent.json",
     "packages/eslint-config-mte/index.ts"
+  ],
+  "references": [
+    {
+      "path": "packages/real-time/src/tsconfig.json"
+    }
   ]
 }
