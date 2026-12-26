@@ -309,8 +309,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))
       fuzzysort:
-        specifier: 4.0.2
-        version: 4.0.2
+        specifier: 4.1.0
+        version: 4.1.0
       lightningcss:
         specifier: 1.33.0
         version: 1.33.0
@@ -2519,8 +2519,8 @@ packages:
   function-bind@1.1.2:
     resolution: {integrity: sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==}
 
-  fuzzysort@4.0.2:
-    resolution: {integrity: sha512-3c7yD6rK1EXIsqpcu1ZVzXJugODWNMzvUij6yTiziaAHrpNS8kzFOI9mJLE8pmG4K9JOaVgzQRgklfOEk8f4Tg==}
+  fuzzysort@4.1.0:
+    resolution: {integrity: sha512-PY29HdjM+bKeYODCZ2xCY+VMaPQ4Gk0XUyhdQk6hYrdszNdXyHr34IqE3v2ltm7NEOxXgP26u5xeL52/N1qrHg==}
 
   gensync@1.0.0-beta.2:
     resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==}
@@ -6117,7 +6117,7 @@ snapshots:
 
   function-bind@1.1.2: {}
 
-  fuzzysort@4.0.2: {}
+  fuzzysort@4.1.0: {}
 
   gensync@1.0.0-beta.2: {}
 
