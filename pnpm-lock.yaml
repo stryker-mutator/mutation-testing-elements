@@ -187,17 +187,17 @@ catalogs:
       specifier: ^10.0.0
       version: 10.0.1
     '@stryker-mutator/core':
-      specifier: 10.1.1
-      version: 10.1.1
+      specifier: 10.3.0
+      version: 10.3.0
     '@stryker-mutator/mocha-runner':
-      specifier: 10.1.1
-      version: 10.1.1
+      specifier: 10.3.0
+      version: 10.3.0
     '@stryker-mutator/typescript-checker':
-      specifier: 10.1.1
-      version: 10.1.1
+      specifier: 10.3.0
+      version: 10.3.0
     '@stryker-mutator/vitest-runner':
-      specifier: 10.1.1
-      version: 10.1.1
+      specifier: 10.3.0
+      version: 10.3.0
     eslint:
       specifier: ^10.0.0
       version: 10.17.0
@@ -271,13 +271,13 @@ importers:
         version: 1.66.1
       '@stryker-mutator/core':
         specifier: 'catalog:'
-        version: 10.1.1(@types/node@26.6.12)
+        version: 10.3.0(@types/node@26.6.12)
       '@stryker-mutator/typescript-checker':
         specifier: 'catalog:'
-        version: 10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(@typescript/typescript6@6.0.2)
+        version: 10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(@typescript/typescript6@6.0.2)
       '@stryker-mutator/vitest-runner':
         specifier: 'catalog:'
-        version: 10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(vitest@5.1.2)
+        version: 10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(vitest@5.1.2)
       '@tailwindcss/forms':
         specifier: 0.5.11
         version: 0.5.11(tailwindcss@4.3.5)
@@ -383,13 +383,13 @@ importers:
     devDependencies:
       '@stryker-mutator/core':
         specifier: 'catalog:'
-        version: 10.1.1(@types/node@26.6.12)
+        version: 10.3.0(@types/node@26.6.12)
       '@stryker-mutator/mocha-runner':
         specifier: 'catalog:'
-        version: 10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(mocha@11.8.2)
+        version: 10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(mocha@11.8.2)
       '@stryker-mutator/typescript-checker':
         specifier: 'catalog:'
-        version: 10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(@typescript/typescript6@6.0.2)
+        version: 10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(@typescript/typescript6@6.0.2)
       eslint:
         specifier: 'catalog:'
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -403,13 +403,13 @@ importers:
     devDependencies:
       '@stryker-mutator/core':
         specifier: 'catalog:'
-        version: 10.1.1(@types/node@26.6.12)
+        version: 10.3.0(@types/node@26.6.12)
       '@stryker-mutator/mocha-runner':
         specifier: 'catalog:'
-        version: 10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(mocha@11.8.2)
+        version: 10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(mocha@11.8.2)
       '@stryker-mutator/typescript-checker':
         specifier: 'catalog:'
-        version: 10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(@typescript/typescript6@6.0.2)
+        version: 10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(@typescript/typescript6@6.0.2)
       eslint:
         specifier: 'catalog:'
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -1326,41 +1326,41 @@ packages:
   '@sinonjs/samsam@10.0.2':
     resolution: {integrity: sha512-8lVwD1Df1BmzoaOLhMcGGcz/Jyr5QY2KSB75/YK1QgKzoabTeLdIVyhXNZK9ojfSKSdirbXqdbsXXqP9/Ve8+A==}
 
-  '@stryker-mutator/api@10.1.1':
-    resolution: {integrity: sha512-3s/ECsrD1Tf1WEB7amBk0HxjN7zgkabKvmqnI2C831rTNszJ6o2HoV9PVxtElDEWxb2+t4iavK5x25G+DTUOUA==}
+  '@stryker-mutator/api@10.3.0':
+    resolution: {integrity: sha512-dg/DaObhuzb8HFpmyio5tQ1eNHGoBm7HLbgkAXV8NfMfEQNTaP88IB1LscYSR95goqBhk044YDtWhAF6rnfuaQ==}
     engines: {node: '>=22.0.0'}
 
-  '@stryker-mutator/core@10.1.1':
-    resolution: {integrity: sha512-4xJAOCw9utJMLyrTk9gINi434tBxnyuwt8lU/InyoKagKd2/zh/2ui7ncWoD0qZeJrxClYzblg8iUh5ewBAB3Q==}
+  '@stryker-mutator/core@10.3.0':
+    resolution: {integrity: sha512-VTr3ivrttKbzHzvoHTeUM1uwIUqtEicct/znb6SL/ufAT5IWBUDIC0xHYSNBeak0j7fmR3FZo8qX5sHrDHu0oQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@stryker-mutator/instrumenter@10.1.1':
-    resolution: {integrity: sha512-Vyude2i8LhDciLV1q6J55KtdA7gZpRuMfZcBcmWV6hLHAvWocoPKnCKc5BlZt1mwGWkX3Olc0457I7Ue6F1WEg==}
+  '@stryker-mutator/instrumenter@10.3.0':
+    resolution: {integrity: sha512-PVCZCXF+jqbXQ7MWd3Xnw64kwMDOHTR7MI+9lhkmIDpe7l4xTBmguu+SVvIN87mXELt91PSjklV0OzF8ogI6Rg==}
     engines: {node: '>=22.0.0'}
 
-  '@stryker-mutator/mocha-runner@10.1.1':
-    resolution: {integrity: sha512-6YYhwRaDajdA2Fgn+P9tcAJ4kGc/cRQv9zSYqQD9oYMhuY8xUMZmHmOca/+0keTGjL/NmpFNbdujF8ge6f2guA==}
+  '@stryker-mutator/mocha-runner@10.3.0':
+    resolution: {integrity: sha512-rp1ybxJV8uX8j1ThI29AjR/DsB/676QLpsVMGDBOnx3M9AX+8g18HB+JBMgppq234ndEb/dnlCHuoRb6NYV1+A==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@stryker-mutator/core': 10.1.1
+      '@stryker-mutator/core': 10.3.0
       mocha: '>= 7.2 < 13'
 
-  '@stryker-mutator/typescript-checker@10.1.1':
-    resolution: {integrity: sha512-Tgsqu+bYPS10jzvRHKXdLTuGEyma1sjJ8lKqqtU+sylqbpYznz41YiBflQaE61UEeutXAIbENrb06GkImWOJ0A==}
+  '@stryker-mutator/typescript-checker@10.3.0':
+    resolution: {integrity: sha512-K3PVam8QXVNYd+ybdriInJVpMhOSDkLWU7s9jGIBSXsQmXLl4CM4z22mWeDA/wCX+KTjq2cxofl1iRzNfR97/g==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@stryker-mutator/core': 10.1.1
-      typescript: '>=3.6'
+      '@stryker-mutator/core': 10.3.0
+      typescript: '>=3.6.0 <7.0.0 || >=7.1.0'
 
-  '@stryker-mutator/util@10.1.1':
-    resolution: {integrity: sha512-Z0zDzsmhoSykE1gT3DvD1knFxySgNMfBlpSSs1j87kWvjEMfeMqfLOk0bqEPRg/rTFIUNSEXLZapxePUhZmfZA==}
+  '@stryker-mutator/util@10.3.0':
+    resolution: {integrity: sha512-zZyMORBLfPj254d5RUN4ACTboNA4MYK7RxPQJlA9DsuqtFYlizsg6t7fTKrApgohptxM9TAXTPpx8SsQErjiCg==}
 
-  '@stryker-mutator/vitest-runner@10.1.1':
-    resolution: {integrity: sha512-w/OmNt1vHD4Yeacy8Rxhl2Ue/9l662iyOW8XxM4rc9huixF6IySHW3cvhTs8JnMvG9tG7vS7ZZ52wUXx7xy1IQ==}
+  '@stryker-mutator/vitest-runner@10.3.0':
+    resolution: {integrity: sha512-ehyTHTfWRqvBTIZexfzt7pM8IyyWGiGRWOiBu3tJ7IF0YkoXX7SxOWQYX54ySbIHrONeYf+U2t4OBD7HJt89sA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@stryker-mutator/core': 10.1.1
+      '@stryker-mutator/core': 10.3.0
       vitest: '>=2.0.0'
 
   '@tailwindcss/forms@0.5.11':
@@ -5000,19 +5000,19 @@ snapshots:
       '@sinonjs/commons': 3.0.1
       type-detect: 4.1.0
 
-  '@stryker-mutator/api@10.1.1':
+  '@stryker-mutator/api@10.3.0':
     dependencies:
       mutation-testing-metrics: 3.8.4
       mutation-testing-report-schema: 3.8.4
       tslib: 2.8.1
       typed-inject: 5.0.0
 
-  '@stryker-mutator/core@10.1.1(@types/node@26.6.12)':
+  '@stryker-mutator/core@10.3.0(@types/node@26.6.12)':
     dependencies:
       '@inquirer/prompts': 8.8.2(@types/node@26.6.12)
-      '@stryker-mutator/api': 10.1.1
-      '@stryker-mutator/instrumenter': 10.1.1
-      '@stryker-mutator/util': 10.1.1
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/instrumenter': 10.3.0
+      '@stryker-mutator/util': 10.3.0
       ajv: 8.20.0
       chalk: 5.6.2
       commander: 14.0.3
@@ -5020,6 +5020,7 @@ snapshots:
       emoji-regex: 10.6.0
       execa: 9.6.1
       json-rpc-2.0: 1.8.1
+      jsonc-parser: 3.3.1
       lodash.groupby: 4.6.0
       minimatch: 10.2.6
       mutation-server-protocol: 0.4.1
@@ -5038,7 +5039,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@stryker-mutator/instrumenter@10.1.1':
+  '@stryker-mutator/instrumenter@10.3.0':
     dependencies:
       '@babel/core': 8.0.10
       '@babel/generator': 8.0.10
@@ -5048,36 +5049,36 @@ snapshots:
       '@babel/preset-react': 8.0.1(@babel/core@8.0.10)
       '@babel/preset-typescript': 8.0.7(@babel/core@8.0.10)
       '@babel/traverse': 8.0.10
-      '@stryker-mutator/api': 10.1.1
-      '@stryker-mutator/util': 10.1.1
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/util': 10.3.0
       angular-html-parser: 10.11.0
       semver: 7.8.6
       tslib: 2.8.1
       weapon-regex: 2.0.6
 
-  '@stryker-mutator/mocha-runner@10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(mocha@11.8.2)':
+  '@stryker-mutator/mocha-runner@10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(mocha@11.8.2)':
     dependencies:
-      '@stryker-mutator/api': 10.1.1
-      '@stryker-mutator/core': 10.1.1(@types/node@26.6.12)
-      '@stryker-mutator/util': 10.1.1
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/core': 10.3.0(@types/node@26.6.12)
+      '@stryker-mutator/util': 10.3.0
       mocha: 11.8.2
       tslib: 2.8.1
 
-  '@stryker-mutator/typescript-checker@10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(@typescript/typescript6@6.0.2)':
+  '@stryker-mutator/typescript-checker@10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(@typescript/typescript6@6.0.2)':
     dependencies:
-      '@stryker-mutator/api': 10.1.1
-      '@stryker-mutator/core': 10.1.1(@types/node@26.6.12)
-      '@stryker-mutator/util': 10.1.1
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/core': 10.3.0(@types/node@26.6.12)
+      '@stryker-mutator/util': 10.3.0
       semver: 7.8.6
       typescript: '@typescript/typescript6@6.0.2'
 
-  '@stryker-mutator/util@10.1.1': {}
+  '@stryker-mutator/util@10.3.0': {}
 
-  '@stryker-mutator/vitest-runner@10.1.1(@stryker-mutator/core@10.1.1(@types/node@26.6.12))(vitest@5.1.2)':
+  '@stryker-mutator/vitest-runner@10.3.0(@stryker-mutator/core@10.3.0(@types/node@26.6.12))(vitest@5.1.2)':
     dependencies:
-      '@stryker-mutator/api': 10.1.1
-      '@stryker-mutator/core': 10.1.1(@types/node@26.6.12)
-      '@stryker-mutator/util': 10.1.1
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/core': 10.3.0(@types/node@26.6.12)
+      '@stryker-mutator/util': 10.3.0
       semver: 7.8.6
       tslib: 2.8.1
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.0))
